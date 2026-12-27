@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" data-page="404">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Page Not Found — ORCSoftware</title>
+  <meta name="theme-color" content="#141713" />
+  <link rel="icon" type="image/svg+xml" href="/assets/img/orcsoftware-logo.svg" />
+  <link rel="stylesheet" href="/assets/css/tactile.css" />
+</head>
+<body>
+  <header class="site-header" data-site-header>
+    <div class="container site-header__inner">
+      <a class="brand-link" href="/">
+        <img class="brand-link__icon" src="/assets/img/orcsoftware-logo.svg" alt="" width="34" height="34" />
+        <span class="brand-link__name">ORCSoftware</span>
+      </a>
+
+      <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <span class="nav-toggle__bars" aria-hidden="true"><span></span><span></span><span></span></span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" data-site-nav aria-label="Primary navigation">
+        <div class="site-nav__links">
+          <a class="site-nav__link" href="/" data-i18n="nav.home">Home</a>
+          <a class="site-nav__link" href="/orcsync/" data-i18n="nav.orcsync">ORCSync</a>
+          <a class="site-nav__link" href="/orcsync/#download" data-i18n="nav.downloads">Downloads</a>
+          <a class="site-nav__link" href="https://github.com/orcsoftware-org/orcsync" rel="noopener" data-i18n="nav.github">GitHub</a>
+        </div>
+        <div class="header-controls">
+          <div class="lang-switch" role="group" aria-label="Language">
+            <button class="lang-switch__btn" type="button" data-lang-btn="en" aria-pressed="true" lang="en">EN</button>
+            <button class="lang-switch__btn" type="button" data-lang-btn="ru" aria-pressed="false" lang="ru">RU</button>
+            <button class="lang-switch__btn" type="button" data-lang-btn="nl" aria-pressed="false" lang="nl">NL</button>
+          </div>
+          <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false" aria-label="Switch to light theme">
+            <span class="orc-led orc-led--amber" aria-hidden="true"></span>
+            <span data-theme-label>Light</span>
+          </button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container container--narrow">
+      <div class="orc-card" style="text-align:center;padding:3rem 1.75rem;">
+        <div class="eyebrow" style="justify-content:center;" data-i18n="notfound.eyebrow">Error 404</div>
+        <h1 class="section-title" style="margin-bottom:0.75rem;" data-i18n="notfound.title">This page does not exist.</h1>
+        <p class="section-lead" style="max-width:44ch;margin:0 auto 1.75rem;" data-i18n="notfound.body">
+          Head to ORCSoftware home or jump straight to the ORCSync downloads page.
+        </p>
+        <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:0.75rem;">
+          <a class="orc-btn orc-btn--amber" href="/orcsync/" data-i18n="notfound.ctaDownloads">ORCSync Downloads</a>
+          <a class="orc-btn orc-btn--steel" href="/" data-i18n="notfound.ctaHome">ORCSoftware Home</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="/assets/js/i18n.js" defer></script>
+  <script src="/assets/js/site.js" defer></script>
+</body>
+</html>

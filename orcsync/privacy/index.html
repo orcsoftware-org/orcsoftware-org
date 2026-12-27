@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" data-page="privacy">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — ORCSync | ORCSoftware</title>
+  <meta name="description" content="ORCSync Privacy Policy: zero cloud servers, zero accounts, zero analytics, and direct peer-to-peer file transfers strictly between devices you trust." />
+  <meta name="theme-color" content="#141713" />
+  <link rel="canonical" href="https://orcsoftware.org/orcsync/privacy/" />
+  <link rel="icon" type="image/svg+xml" href="../../assets/img/orcsync-icon.svg" />
+  <link rel="stylesheet" href="../../assets/css/tactile.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="common.skip">Skip to main content</a>
+
+  <header class="site-header" data-site-header>
+    <div class="container site-header__inner">
+      <a class="brand-link" href="../../">
+        <img class="brand-link__icon" src="../../assets/img/orcsoftware-logo.svg" alt="" width="34" height="34" />
+        <span class="brand-link__name">ORCSoftware</span>
+      </a>
+
+      <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <span class="nav-toggle__bars" aria-hidden="true"><span></span><span></span><span></span></span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" data-site-nav aria-label="Primary navigation">
+        <div class="site-nav__links">
+          <a class="site-nav__link" href="../../" data-i18n="nav.home">Home</a>
+          <a class="site-nav__link" href="../" data-i18n="nav.orcsync">ORCSync</a>
+          <a class="site-nav__link" href="../#download" data-i18n="nav.downloads">Downloads</a>
+          <a class="site-nav__link" href="https://github.com/orcsoftware-org/orcsync" rel="noopener" data-i18n="nav.github">GitHub</a>
+        </div>
+        <div class="header-controls">
+          <div class="lang-switch" role="group" aria-label="Language">
+            <button class="lang-switch__btn" type="button" data-lang-btn="en" aria-pressed="true" lang="en">EN</button>
+            <button class="lang-switch__btn" type="button" data-lang-btn="ru" aria-pressed="false" lang="ru">RU</button>
+            <button class="lang-switch__btn" type="button" data-lang-btn="nl" aria-pressed="false" lang="nl">NL</button>
+          </div>
+          <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false" aria-label="Switch to light theme">
+            <span class="orc-led orc-led--amber" aria-hidden="true"></span>
+            <span data-theme-label>Light</span>
+          </button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="section">
+    <div class="container container--narrow">
+      <div class="orc-card prose">
+        <div class="eyebrow" data-i18n="privacy.eyebrow">ORCSync Privacy Policy</div>
+        <h1 class="section-title" style="margin-bottom:0.5rem;" data-i18n="privacy.title">Your files never touch our servers — because we don't have any.</h1>
+        <p class="mono" style="font-size:0.84rem;color:var(--text-muted);margin-bottom:1.75rem;" data-i18n="privacy.date">
+          Effective date: December 26, 2026 &middot; Android, Windows, macOS, and Linux
+        </p>
+
+        <h2 data-i18n="privacy.s1.h">1. Summary</h2>
+        <p data-i18n-html="privacy.s1.p">
+          <strong>ORCSync</strong> is a local-first, peer-to-peer file sharing and synchronization application
+          from <strong>ORCSoftware</strong>. It operates directly between devices you explicitly pair over
+          your local network or Android Wi-Fi Direct.
+        </p>
+        <ul>
+          <li data-i18n-html="privacy.s1.li1">We do <strong>not</strong> operate cloud storage, sync relays, or user account servers.</li>
+          <li data-i18n-html="privacy.s1.li2">We do <strong>not</strong> collect, transmit, sell, or share personal data, file contents, file names, contacts, or location history.</li>
+          <li data-i18n-html="privacy.s1.li3">We do <strong>not</strong> include advertising SDKs, third-party analytics, or crash telemetry trackers.</li>
+        </ul>
+
+        <h2 data-i18n="privacy.s2.h">2. Data Stored Locally on Your Device</h2>
+        <p data-i18n="privacy.s2.p1">ORCSync stores operational state only on your own device:</p>
+        <ul>
+          <li data-i18n="privacy.s2.li1">A self-signed device identity (certificate and private key) used to encrypt and verify peer connections.</li>
+          <li data-i18n="privacy.s2.li2">Display names, certificate fingerprints, and local network addresses of devices you pair with.</li>
+          <li data-i18n="privacy.s2.li3">Sync rules, organization presets, file-type filters, and transfer history in a local database.</li>
+          <li data-i18n="privacy.s2.li4">Local diagnostic logs (never uploaded; exported only if you manually choose to copy or save them).</li>
+        </ul>
+        <p data-i18n="privacy.s2.p2">
+          If you export a backup, it is written only where you choose and can be encrypted with your own passphrase.
+        </p>
+
+        <h2 data-i18n="privacy.s3.h">3. Direct Peer-to-Peer Network Traffic</h2>
+        <p data-i18n="privacy.s3.p">
+          File data and sync control traffic travel directly between your paired devices over encrypted
+          peer-to-peer connections. On your local network, ORCSync may send local discovery beacons so your
+          devices on the same network can find each other.
+        </p>
+
+        <h2 data-i18n="privacy.s4.h">4. Platform Permissions</h2>
+        <ul>
+          <li data-i18n-html="privacy.s4.li1"><strong>Storage / Folders</strong>: ORCSync accesses only the specific folders or files you explicitly pick. On Android, it uses the system Storage Access Framework and does not request broad &ldquo;All files access&rdquo;.</li>
+          <li data-i18n-html="privacy.s4.li2"><strong>Camera (Android)</strong>: Used solely on-device to scan pairing QR codes. No camera images are stored or transmitted.</li>
+          <li data-i18n-html="privacy.s4.li3"><strong>Local Network / Wi-Fi / Nearby Devices</strong>: Used strictly to discover nearby ORCSync peers on your network and establish Android Wi-Fi Direct connections. ORCSync never collects or stores geographic location data.</li>
+          <li data-i18n-html="privacy.s4.li4"><strong>Foreground Service &amp; Notifications (Android)</strong>: Keeps active file transfers reliable in the background and shows progress.</li>
+        </ul>
+
+        <h2 data-i18n="privacy.s5.h">5. Website Privacy (orcsoftware.org)</h2>
+        <p data-i18n-html="privacy.s5.p">
+          This static website sets no tracking cookies and runs no analytics scripts. Visiting
+          <code class="mono">orcsoftware.org/orcsync</code> may fetch the latest release version from the
+          public GitHub Releases API; downloading a file connects directly to GitHub Releases (or Google Play
+          when installed through the Play Store).
+        </p>
+
+        <h2 data-i18n="privacy.s6.h">6. Changes &amp; Contact</h2>
+        <p data-i18n-html="privacy.s6.p">
+          Updates to this policy are published at <code class="mono">https://orcsoftware.org/orcsync/privacy/</code>.
+          Questions can be raised at
+          <a href="https://github.com/orcsoftware-org/orcsync" rel="noopener">github.com/orcsoftware-org/orcsync</a>.
+        </p>
+
+        <div style="margin-top:2rem;padding-top:1.25rem;border-top:1px solid var(--border-subtle);display:flex;flex-wrap:wrap;gap:0.75rem;">
+          <a class="orc-btn orc-btn--olive orc-btn--sm" href="../" data-i18n="privacy.backOrcsync">&larr; Back to ORCSync</a>
+          <a class="orc-btn orc-btn--steel orc-btn--sm" href="../../" data-i18n="privacy.backHome">ORCSoftware Home</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__bottom" style="margin-top:0;padding-top:0;border-top:none;">
+        <span>&copy; 2026 ORCSoftware &middot; orcsoftware.org/orcsync/privacy</span>
+        <span class="mono" data-i18n="footer.bottom.orcsync">Zero cloud &middot; Zero trackers</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../../assets/js/i18n.js" defer></script>
+  <script src="../../assets/js/site.js" defer></script>
+</body>
+</html>

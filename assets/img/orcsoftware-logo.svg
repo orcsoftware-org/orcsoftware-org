@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="gunmetalRim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4A5344"/>
+      <stop offset="50%" stop-color="#282E25"/>
+      <stop offset="100%" stop-color="#10130E"/>
+    </linearGradient>
+    <linearGradient id="armorOlive" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#768761"/>
+      <stop offset="45%" stop-color="#4D5A3D"/>
+      <stop offset="100%" stop-color="#28301E"/>
+    </linearGradient>
+    <radialGradient id="ironPit" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#22271F"/>
+      <stop offset="70%" stop-color="#131611"/>
+      <stop offset="100%" stop-color="#090B08"/>
+    </radialGradient>
+    <linearGradient id="forgedSteel" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F5F7F2"/>
+      <stop offset="35%" stop-color="#C0C8B8"/>
+      <stop offset="75%" stop-color="#757E6E"/>
+      <stop offset="100%" stop-color="#3A4036"/>
+    </linearGradient>
+    <linearGradient id="amberSteel" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFE08A"/>
+      <stop offset="35%" stop-color="#FFAA1C"/>
+      <stop offset="75%" stop-color="#C75C00"/>
+      <stop offset="100%" stop-color="#612600"/>
+    </linearGradient>
+    <filter id="heavyShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="12" stdDeviation="8" flood-color="#000000" flood-opacity="0.85"/>
+    </filter>
+  </defs>
+
+  <!-- Outer Heavy Chiseled War-Shield Rim -->
+  <polygon points="68,20 444,20 492,92 492,356 256,494 20,356 20,92"
+           fill="url(#gunmetalRim)" stroke="#080A07" stroke-width="12" stroke-linejoin="bevel"/>
+
+  <!-- Thick Olive-Drab Beveled Armor Frame -->
+  <polygon points="84,44 428,44 468,104 468,342 256,466 44,342 44,104"
+           fill="url(#armorOlive)" stroke="#98AA82" stroke-width="4" stroke-linejoin="bevel"/>
+
+  <!-- Deep Recessed Cast-Iron Shield Pit -->
+  <polygon points="108,76 404,76 436,124 436,324 256,430 76,324 76,124"
+           fill="url(#ironPit)" stroke="#070906" stroke-width="12" stroke-linejoin="bevel"/>
+
+  <!-- Interlocked Brutalist 'ƆOR' Organisation Sigil (O, R, and backwards C) -->
+  <g filter="url(#heavyShadow)">
+    <!-- Lower Half of Backwards 'C' ('Ɔ') passing BEHIND 'O' -->
+    <polygon points="110,270 110,292 154,336 232,336 276,292 276,220 248,220 248,280 222,306 166,306 140,280 140,270"
+             fill="url(#forgedSteel)" stroke="#0B0E0A" stroke-width="8" stroke-linejoin="bevel"/>
+
+    <!-- Center Forged Amber-Bronze 'O' Core Ring (weaves OVER lower 'Ɔ', UNDER upper 'Ɔ' & 'R') -->
+    <path d="M 206,124 L 288,124 L 332,168 L 332,292 L 288,336 L 206,336 L 162,292 L 162,168 Z
+             M 218,154 L 192,180 L 192,280 L 218,306 L 276,306 L 302,280 L 302,180 L 276,154 Z"
+          fill="url(#amberSteel)" fill-rule="evenodd" stroke="#0B0E0A" stroke-width="8" stroke-linejoin="bevel"/>
+    <!-- Specular Chisel Edge on 'O' -->
+    <polyline points="172,284 172,172 210,134 284,134"
+              fill="none" stroke="#FFF2C2" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" opacity="0.7"/>
+
+    <!-- Upper & Spine of Backwards 'C' ('Ɔ') passing OVER 'O' at top -->
+    <polygon points="110,190 110,168 154,124 232,124 276,168 276,238 248,238 248,180 222,154 166,154 140,180 140,190"
+             fill="url(#forgedSteel)" stroke="#0B0E0A" stroke-width="8" stroke-linejoin="bevel"/>
+    <!-- Specular Chisel Edge on Backwards 'C' -->
+    <polyline points="120,184 120,172 158,134 228,134"
+              fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" opacity="0.65"/>
+
+    <!-- Right Forged Steel 'R' -->
+    <path d="M 248,124 L 336,124 L 378,166 L 378,206 L 348,236 L 398,336 L 362,336 L 312,240 L 278,240 L 278,336 L 248,336 Z
+             M 278,154 L 278,210 L 328,210 L 348,190 L 348,174 L 328,154 Z"
+          fill="url(#forgedSteel)" fill-rule="evenodd" stroke="#0B0E0A" stroke-width="8" stroke-linejoin="bevel"/>
+    <!-- Specular Chisel Edge on 'R' -->
+    <polyline points="258,326 258,134 332,134 368,170"
+              fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" opacity="0.65"/>
+  </g>
+</svg>
