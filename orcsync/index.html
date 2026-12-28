@@ -424,41 +424,8 @@
           </div>
         </div>
 
-        <!-- Optional Details Drawers -->
         <details class="orc-details">
-          <summary data-i18n="orcsync.notes.summary">Install notes, Google Play &amp; OS certification status</summary>
-          <div class="orc-details__body">
-            <ul class="note-list">
-              <li data-i18n-html="orcsync.notes.android"><strong>Google Play Store:</strong> Official listing is in preparation alongside our <a href="./privacy/">Privacy Policy</a>. Direct APKs stay available here permanently.</li>
-              <li data-i18n-html="orcsync.notes.windows"><strong>Windows:</strong> Until Authenticode code signing is active, SmartScreen may ask you to confirm on first launch. Allow Private Network access for <code class="mono">orcsync-daemon.exe</code> when prompted.</li>
-              <li data-i18n-html="orcsync.notes.macos"><strong>macOS:</strong> Until Apple Developer ID notarization is enabled, Control-click <code class="mono">ORCSync.app</code> and choose <em>Open</em> (or run <code class="mono">xattr -dr com.apple.quarantine ORCSync.app</code>).</li>
-              <li data-i18n-html="orcsync.notes.linux"><strong>Linux:</strong> Extract the ZIP anywhere and run <code class="mono">./orcsync</code>. All releases are also on <a href="https://github.com/orcsoftware-org/orcsync/releases" rel="noopener">GitHub Releases</a>.</li>
-            </ul>
-          </div>
-        </details>
-
-        <details class="orc-details">
-          <summary data-i18n="orcsync.sha.summary">Verify download integrity (SHA-256)</summary>
-          <div class="orc-details__body">
-            <div class="cmd-grid">
-              <div class="cmd-block">
-                <div class="cmd-block__label">Linux</div>
-                <div class="orc-well orc-well--deep"><pre>sha256sum -c ORCSync-*.zip.sha256</pre></div>
-              </div>
-              <div class="cmd-block">
-                <div class="cmd-block__label">macOS</div>
-                <div class="orc-well orc-well--deep"><pre>shasum -a 256 -c ORCSync-*-macos-*.zip.sha256</pre></div>
-              </div>
-              <div class="cmd-block">
-                <div class="cmd-block__label">Windows (PowerShell)</div>
-                <div class="orc-well orc-well--deep"><pre>Get-FileHash .\ORCSync-*-windows-*.zip -Algorithm SHA256</pre></div>
-              </div>
-            </div>
-          </div>
-        </details>
-
-        <details class="orc-details">
-          <summary data-i18n="orcsync.tech.summary">Technical details &amp; architecture</summary>
+          <summary data-i18n="orcsync.tech.summary">How does it work? Design &amp; architecture</summary>
           <div class="orc-details__body">
             <div class="spec-list">
               <div class="spec-item">
@@ -512,7 +479,7 @@
             <span class="brand-link__name">ORCSoftware</span>
           </a>
           <p class="site-footer__tagline" data-i18n="footer.tagline">
-            Ownership, Responsibility, and Control.
+            Ownership, Responsibility, and Control
           </p>
         </div>
 

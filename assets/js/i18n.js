@@ -37,7 +37,7 @@
       "ui.copyLink": "Copy Link",
 
       // Shared Footer
-      "footer.tagline": "Ownership, Responsibility, and Control.",
+      "footer.tagline": "Ownership, Responsibility, and Control",
       "footer.col.org": "ORCSoftware",
       "footer.col.orcsync": "ORCSync",
       "footer.col.code": "Code & Releases",
@@ -54,32 +54,32 @@
 
       // Home (orcsoftware.org)
       "home.hero.title": "Ownership.<br />Responsibility.<br /><span class=\"hero__accent\">Control.</span>",
-      "home.hero.lead": "Software you own — built to keep working on your terms.",
-      "home.hero.ctaPrimary": "Explore ORCSync",
-      "home.hero.ctaSecondary": "Scroll the Story",
+      "home.hero.lead": "Tools that belong to you — and work on your terms.",
+      "home.hero.ctaPrimary": "ORCSync",
+      "home.hero.ctaSecondary": "Why is this needed?",
       "home.pill.o": "Ownership",
       "home.pill.r": "Responsibility",
       "home.pill.c": "Control",
 
-      "home.shift.eyebrow": "The Shift",
-      "home.shift.title": "Modern software traded permanence for permission.",
-      "home.shift.body": "Installing a tool used to mean keeping it. Today, you rent it from someone else's server — until terms change, accounts lock, or features disappear.",
+      "home.shift.eyebrow": "Why is this needed?",
+      "home.shift.title": "The world of software is changing fast",
+      "home.shift.body": "Functionality, security, and design are secondary to ethical principles. Grounded in ethics, we create more than a tool — we change mindsets.",
 
-      "home.why.eyebrow": "Why “ORC”",
-      "home.why.title": "Built like a workshop tool. Not a cloud service.",
-      "home.why.body": "<strong>ORC</strong> stands for Ownership, Responsibility, and Control — three principles that form one clear philosophy and settle every design choice.",
+      "home.why.eyebrow": "What is “ORC”?",
+      "home.why.title": "ORC stands for Ownership, Responsibility, Control",
+      "home.why.body": "These three principles form a cohesive philosophy and guide every decision during software development.",
 
       "home.o.label": "Ownership",
       "home.o.title": "The right to own your software — with a guarantee it keeps working the way it used to.",
-      "home.o.body": "No external server required. No silent changes to how it behaves. Your data stays ordinary files on your own storage.",
+      "home.o.body": "No mandatory registration, accounts, cloud activation, or hidden restrictions.",
 
       "home.r.label": "Responsibility",
       "home.r.title": "Every user is responsible for the decisions they take.",
-      "home.r.body": "The software neither restricts you nor protects you from yourself. Consequences are clear; the choice is yours.",
+      "home.r.body": "The software neither restricts you nor protects you from yourself. Consequences are clear in advance — the choice is up to the user.",
 
       "home.c.label": "Control",
-      "home.c.title": "Control is what makes everything possible.",
-      "home.c.body": "It grants both the right and the means to act on your decisions and build on top of them. The software adapts to your setup.",
+      "home.c.title": "The ability to configure it to your needs — and find what works best.",
+      "home.c.body": "The software's behavior is configured and verified by the user independently as they use it.",
 
       "home.interlock.eyebrow": "Why All Three",
       "home.interlock.title": "Remove one, and the other two collapse.",
@@ -93,10 +93,10 @@
       "home.interlock.c.title": "Both stay hollow.",
       "home.interlock.c.body": "You carry the risk without the means to act.",
 
-      "home.product.eyebrow": "First In Reality",
+      "home.product.eyebrow": "First software built on ORC principles",
       "home.product.title": "Meet ORCSync.",
-      "home.product.body": "Direct peer-to-peer file sharing built on ORC — for Android, Windows, macOS, and Linux.",
-      "home.product.ctaPrimary": "Explore ORCSync",
+      "home.product.body": "Direct peer-to-peer file sharing — Android/Windows/macOS/Linux",
+      "home.product.ctaPrimary": "ORCSync",
       "home.product.ctaSecondary": "Downloads",
 
       // ORCSync (/orcsync/)
@@ -183,14 +183,7 @@
       "orcsync.qr.title": "Get ORCSync on your other device",
       "orcsync.qr.body": "Scan with your phone or open this link on your other computer.",
 
-      "orcsync.notes.summary": "Install notes, Google Play & OS certification status",
-      "orcsync.notes.android": "<strong>Google Play Store:</strong> Official listing is in preparation alongside our <a href=\"./privacy/\">Privacy Policy</a>. Direct APKs stay available here permanently.",
-      "orcsync.notes.windows": "<strong>Windows:</strong> Until Authenticode code signing is active, SmartScreen may ask you to confirm on first launch. Allow Private Network access for <code class=\"mono\">orcsync-daemon.exe</code> when prompted.",
-      "orcsync.notes.macos": "<strong>macOS:</strong> Until Apple Developer ID notarization is enabled, Control-click <code class=\"mono\">ORCSync.app</code> and choose <em>Open</em> (or run <code class=\"mono\">xattr -dr com.apple.quarantine ORCSync.app</code>).",
-      "orcsync.notes.linux": "<strong>Linux:</strong> Extract the ZIP anywhere and run <code class=\"mono\">./orcsync</code>. All releases are also on <a href=\"https://github.com/orcsoftware-org/orcsync/releases\" rel=\"noopener\">GitHub Releases</a>.",
-
-      "orcsync.sha.summary": "Verify download integrity (SHA-256)",
-      "orcsync.tech.summary": "Technical details & architecture",
+      "orcsync.tech.summary": "How does it work? Design & architecture",
       "orcsync.tech.1.label": "Transport Security",
       "orcsync.tech.1.val": "Pinned Mutual TLS (mTLS)",
       "orcsync.tech.1.sub": "Self-signed X.509 certificates pinned by BLAKE3 fingerprint over TCP 49210.",
@@ -274,7 +267,7 @@
       "ui.copyLink": "Скопировать ссылку",
 
       // Shared Footer
-      "footer.tagline": "Владение, Ответственность и Контроль.",
+      "footer.tagline": "Владение, Ответственность и Контроль",
       "footer.col.org": "ORCSoftware",
       "footer.col.orcsync": "ORCSync",
       "footer.col.code": "Код и релизы",
@@ -291,32 +284,32 @@
 
       // Home (orcsoftware.org)
       "home.hero.title": "Владение.<br />Ответственность.<br /><span class=\"hero__accent\">Контроль.</span>",
-      "home.hero.lead": "Софт, который принадлежит вам — и работает на ваших условиях.",
-      "home.hero.ctaPrimary": "Открыть ORCSync",
-      "home.hero.ctaSecondary": "Читать историю",
+      "home.hero.lead": "Инструменты, которые принадлежат вам — и работают на ваших условиях.",
+      "home.hero.ctaPrimary": "ORCSync",
+      "home.hero.ctaSecondary": "Зачем это нужно?",
       "home.pill.o": "Владение",
       "home.pill.r": "Ответственность",
       "home.pill.c": "Контроль",
 
-      "home.shift.eyebrow": "Что изменилось",
-      "home.shift.title": "Современный софт заменил владение на временный доступ.",
-      "home.shift.body": "Раньше установить программу означало получить её навсегда. Сегодня её арендуют через чужой сервер — пока не сменятся условия, не закроется аккаунт или не исчезнут нужные функции.",
+      "home.shift.eyebrow": "Зачем это нужно?",
+      "home.shift.title": "Мир программного обеспечения быстро меняется",
+      "home.shift.body": "Функциональность, безопасность, дизайн — вторичны по отношению к этическим принципам. Основываясь на этике, мы создаём больше, чем инструмент — мы меняем сознание.",
 
-      "home.why.eyebrow": "Почему «ORC»",
-      "home.why.title": "Собран как рабочий инструмент. Не как облачный сервис.",
-      "home.why.body": "<strong>ORC</strong> — это <em>Ownership, Responsibility, Control</em> (Владение, Ответственность, Контроль) — три принципа, которые складываются в цельную философию и определяют каждое решение.",
+      "home.why.eyebrow": "Что такое «ORC»?",
+      "home.why.title": "ORC — это Ownership, Responsibility, Control (Владение, Ответственность, Контроль)",
+      "home.why.body": "Эти три принципа складываются в цельную философию и определяют каждое решение во время разработки программного продукта.",
 
       "home.o.label": "Владение",
       "home.o.title": "Право владеть своим софтом — с гарантией, что он продолжит работать так же, как раньше.",
-      "home.o.body": "Без обязательного внешнего сервера. Без скрытых изменений в работе. Ваши данные остаются обычными файлами на вашем диске.",
+      "home.o.body": "Без обязательных регистраций, аккаунтов, облачной активации или скрытых ограничений.",
 
       "home.r.label": "Ответственность",
       "home.r.title": "Каждый пользователь сам отвечает за принятые решения.",
-      "home.r.body": "Программа не ограничивает вас и не защищает от самих себя. Последствия ясны заранее — выбор за вами.",
+      "home.r.body": "Программа не ограничивает вас и не защищает от самих себя. Последствия ясны заранее — выбор за пользователем.",
 
       "home.c.label": "Контроль",
-      "home.c.title": "Контроль делает всё остальное возможным.",
-      "home.c.body": "Он даёт и право, и средства воплощать свои решения и строить на их основе. Софт подстраивается под вашу систему.",
+      "home.c.title": "Возможность настроить под себя — и найти то, что подходит лучше всего.",
+      "home.c.body": "Поведение программы настраивается и проверяется пользователем самостоятельно, в процессе использования.",
 
       "home.interlock.eyebrow": "Почему важны все три",
       "home.interlock.title": "Уберите один — и два других рухнут.",
@@ -330,10 +323,10 @@
       "home.interlock.c.title": "Оба теряют смысл.",
       "home.interlock.c.body": "Вы несёте риски без возможности действовать.",
 
-      "home.product.eyebrow": "Первое воплощение",
+      "home.product.eyebrow": "Первый софт, построенный по ORC-принципам",
       "home.product.title": "Знакомьтесь — ORCSync.",
-      "home.product.body": "Прямой P2P-обмен файлами на принципах ORC — для Android, Windows, macOS и Linux.",
-      "home.product.ctaPrimary": "Открыть ORCSync",
+      "home.product.body": "Прямой P2P-файлообмен — Android/Windows/macOS/Linux",
+      "home.product.ctaPrimary": "ORCSync",
       "home.product.ctaSecondary": "Скачать",
 
       // ORCSync (/orcsync/)
@@ -420,13 +413,6 @@
       "orcsync.qr.title": "Установите ORCSync на второе устройство",
       "orcsync.qr.body": "Наведите камеру телефона или откройте эту ссылку на другом компьютере.",
 
-      "orcsync.notes.summary": "Заметки по установке, Google Play и сертификация ОС",
-      "orcsync.notes.android": "<strong>Google Play Store:</strong> официальная публикация готовится вместе с нашей <a href=\"./privacy/\">Политикой конфиденциальности</a>. Прямые APK останутся доступны здесь навсегда.",
-      "orcsync.notes.windows": "<strong>Windows:</strong> пока не включена подпись Authenticode, SmartScreen может запросить подтверждение при первом запуске. Разрешите доступ в частной сети для <code class=\"mono\">orcsync-daemon.exe</code>.",
-      "orcsync.notes.macos": "<strong>macOS:</strong> пока не включена проверка Apple Developer ID (нотаризация), откройте <code class=\"mono\">ORCSync.app</code> через Control-клик → <em>Открыть</em> (или выполните <code class=\"mono\">xattr -dr com.apple.quarantine ORCSync.app</code>).",
-      "orcsync.notes.linux": "<strong>Linux:</strong> распакуйте ZIP в любую папку и запустите <code class=\"mono\">./orcsync</code>. Все релизы также доступны на <a href=\"https://github.com/orcsoftware-org/orcsync/releases\" rel=\"noopener\">GitHub Releases</a>.",
-
-      "orcsync.sha.summary": "Проверка целостности загрузки (SHA-256)",
       "orcsync.tech.summary": "Технические детали и архитектура",
       "orcsync.tech.1.label": "Защита передачи",
       "orcsync.tech.1.val": "Mutual TLS (mTLS) с привязкой сертификатов",
@@ -511,7 +497,7 @@
       "ui.copyLink": "Kopieer link",
 
       // Shared Footer
-      "footer.tagline": "Eigenaarschap, Verantwoordelijkheid en Controle.",
+      "footer.tagline": "Eigenaarschap, Verantwoordelijkheid en Controle",
       "footer.col.org": "ORCSoftware",
       "footer.col.orcsync": "ORCSync",
       "footer.col.code": "Code & Releases",
@@ -528,32 +514,32 @@
 
       // Home (orcsoftware.org)
       "home.hero.title": "Eigenaarschap.<br />Verantwoordelijkheid.<br /><span class=\"hero__accent\">Controle.</span>",
-      "home.hero.lead": "Software die van jou is — gebouwd om op jouw voorwaarden te blijven werken.",
-      "home.hero.ctaPrimary": "Ontdek ORCSync",
-      "home.hero.ctaSecondary": "Lees het verhaal",
+      "home.hero.lead": "Tools die van jou zijn — en werken op jouw voorwaarden.",
+      "home.hero.ctaPrimary": "ORCSync",
+      "home.hero.ctaSecondary": "Waarom is dit nodig?",
       "home.pill.o": "Eigenaarschap",
       "home.pill.r": "Verantwoordelijkheid",
       "home.pill.c": "Controle",
 
-      "home.shift.eyebrow": "De verschuiving",
-      "home.shift.title": "Moderne software verruilde eigendom voor tijdelijke toegang.",
-      "home.shift.body": "Software installeren betekende vroeger dat je die hield. Vandaag huur je toegang via de server van een ander — tot voorwaarden wijzigen, accounts sluiten of functies verdwijnen.",
+      "home.shift.eyebrow": "Waarom is dit nodig?",
+      "home.shift.title": "De wereld van software verandert snel",
+      "home.shift.body": "Functionaliteit, veiligheid en ontwerp zijn ondergeschikt aan ethische principes. Vanuit ethiek creëren we meer dan een tool — we veranderen de manier van denken.",
 
-      "home.why.eyebrow": "Waarom “ORC”",
-      "home.why.title": "Gebouwd als degelijk gereedschap. Geen clouddienst.",
-      "home.why.body": "<strong>ORC</strong> staat voor <em>Ownership, Responsibility, Control</em> (Eigenaarschap, Verantwoordelijkheid, Controle) — drie principes die samen één heldere filosofie vormen en elke ontwerpkeuze bepalen.",
+      "home.why.eyebrow": "Wat is “ORC”?",
+      "home.why.title": "ORC staat voor Ownership, Responsibility, Control (Eigenaarschap, Verantwoordelijkheid, Controle)",
+      "home.why.body": "Deze drie principes vormen één samenhangende filosofie en bepalen elke beslissing tijdens de softwareontwikkeling.",
 
       "home.o.label": "Eigenaarschap",
       "home.o.title": "Het recht om je software te bezitten — met de garantie dat die blijft werken zoals vroeger.",
-      "home.o.body": "Geen externe server nodig. Geen stille veranderingen in hoe het werkt. Je gegevens blijven gewone bestanden op je eigen schijf.",
+      "home.o.body": "Geen verplichte registratie, accounts, cloudactivatie of verborgen beperkingen.",
 
       "home.r.label": "Verantwoordelijkheid",
       "home.r.title": "Elke gebruiker is verantwoordelijk voor de eigen keuzes.",
-      "home.r.body": "De software beperkt je niet en beschermt je niet tegen jezelf. De gevolgen zijn helder; de keuze is aan jou.",
+      "home.r.body": "De software beperkt je niet en beschermt je niet tegen jezelf. De gevolgen zijn vooraf duidelijk — de keuze is aan de gebruiker.",
 
       "home.c.label": "Controle",
-      "home.c.title": "Controle maakt alles mogelijk.",
-      "home.c.body": "Het geeft je het recht én de middelen om beslissingen uit te voeren en erop voort te bouwen. De software past zich aan jouw werkwijze aan.",
+      "home.c.title": "De mogelijkheid om het naar eigen wens in te stellen — en te vinden wat het beste past.",
+      "home.c.body": "Het gedrag van de software wordt zelfstandig door de gebruiker ingesteld en gecontroleerd tijdens het gebruik.",
 
       "home.interlock.eyebrow": "Waarom alle drie",
       "home.interlock.title": "Haal er één weg, en de andere twee vallen om.",
@@ -567,10 +553,10 @@
       "home.interlock.c.title": "Beide verliezen hun kracht.",
       "home.interlock.c.body": "Je draagt het risico zonder de middelen om te handelen.",
 
-      "home.product.eyebrow": "Eerste in de praktijk",
-      "home.product.title": "Maak kennis met ORCSync.",
-      "home.product.body": "Direct peer-to-peer bestanden delen volgens ORC — voor Android, Windows, macOS en Linux.",
-      "home.product.ctaPrimary": "Ontdek ORCSync",
+      "home.product.eyebrow": "Eerste software gebouwd volgens ORC-principes",
+      "home.product.title": "Ontdek ORCSync.",
+      "home.product.body": "Direct peer-to-peer delen — Android/Windows/macOS/Linux",
+      "home.product.ctaPrimary": "ORCSync",
       "home.product.ctaSecondary": "Downloads",
 
       // ORCSync (/orcsync/)
@@ -657,14 +643,7 @@
       "orcsync.qr.title": "Zet ORCSync op je andere apparaat",
       "orcsync.qr.body": "Scan met je telefoon of open deze link op je andere computer.",
 
-      "orcsync.notes.summary": "Installatietips, Google Play & OS-certificering",
-      "orcsync.notes.android": "<strong>Google Play Store:</strong> de officiële vermelding wordt voorbereid samen met ons <a href=\"./privacy/\">Privacybeleid</a>. Directe APK's blijven hier altijd beschikbaar.",
-      "orcsync.notes.windows": "<strong>Windows:</strong> zolang Authenticode-ondertekening nog niet actief is kan SmartScreen om bevestiging vragen bij de eerste start. Sta toegang op privénetwerken toe voor <code class=\"mono\">orcsync-daemon.exe</code>.",
-      "orcsync.notes.macos": "<strong>macOS:</strong> zolang Apple-notarisatie nog niet actief is, klik je met Control op <code class=\"mono\">ORCSync.app</code> en kies je <em>Open</em> (of voer <code class=\"mono\">xattr -dr com.apple.quarantine ORCSync.app</code> uit).",
-      "orcsync.notes.linux": "<strong>Linux:</strong> pak de ZIP uit en start <code class=\"mono\">./orcsync</code>. Alle versies staan ook op <a href=\"https://github.com/orcsoftware-org/orcsync/releases\" rel=\"noopener\">GitHub Releases</a>.",
-
-      "orcsync.sha.summary": "Controleer downloadintegriteit (SHA-256)",
-      "orcsync.tech.summary": "Technische details & architectuur",
+      "orcsync.tech.summary": "Design & architecture",
       "orcsync.tech.1.label": "Transportbeveiliging",
       "orcsync.tech.1.val": "Mutual TLS (mTLS) met certificaatpinning",
       "orcsync.tech.1.sub": "Zelfondertekende X.509-certificaten vastgezet op BLAKE3-vingerafdruk via TCP 49210.",
