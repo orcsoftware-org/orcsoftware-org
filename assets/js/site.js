@@ -400,6 +400,13 @@
     }
   }
 
+  function initFooterYear() {
+    const year = String(new Date().getFullYear());
+    document.querySelectorAll("[data-footer-year]").forEach((el) => {
+      el.textContent = year;
+    });
+  }
+
   window.addEventListener("orc:langchange", function () {
     applyTheme(document.documentElement.getAttribute("data-theme") || "dark");
     if (updateNavToggleLabel) updateNavToggleLabel();
@@ -415,6 +422,7 @@
   document.addEventListener("DOMContentLoaded", function () {
     initMobileNav();
     initTheme();
+    initFooterYear();
     initDownloadHub();
     initCopyButtons();
     initScrollReveal();
